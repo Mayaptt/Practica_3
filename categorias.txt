@@ -1,0 +1,15 @@
+id;nombre;padre
+CAT01;Electrónica;RAIZ
+CAT02;Informática;CAT01
+CAT03;Portátiles;CAT02
+CAT04;Accesorios;CAT02
+CAT05;Ratones;CAT04
+CAT06;Teclados;CAT04
+CAT07;Telefonía;CAT01
+CAT08;Smartphones;CAT07
+CAT09;Hogar;RAIZ
+CAT10;Iluminación;CAT09
+CAT11;Mobiliario;CAT09
+CAT12;Oficina;RAIZ
+CAT13;Papelería;CAT12
+CAT14;Organización;CAT12

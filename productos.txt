@@ -1,0 +1,13 @@
+id;nombre;categoria;precio;stock
+P001;Portátil Lenovo;CAT03;699.90;10
+P002;Ratón Logitech;CAT05;24.50;35
+P003;Teclado mecánico;CAT06;59.90;15
+P004;Samsung Galaxy;CAT08;399.00;8
+P005;Lámpara LED;CAT10;24.00;3
+P006;Silla ergonómica;CAT11;129.90;5
+P007;Cuaderno A4;CAT13;3.50;40
+P008;Archivador;CAT14;8.90;0
+P009;Ratón inalámbrico;CAT05;19.50;12
+P010;Soporte portátil;CAT04;29.00;4
+P011;Monitor 24 pulgadas;CAT02;149.90;8
+P012;Teclado compacto;CAT06;39.90;2

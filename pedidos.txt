@@ -1,0 +1,5 @@
+id_pedido;id_cliente;id_producto;cantidad;precio_unitario
+PED001;C001;P002;2;24.50
+PED001;C001;P007;3;3.50
+PED002;C002;P005;1;24.00
+PED003;C001;P003;1;59.90
