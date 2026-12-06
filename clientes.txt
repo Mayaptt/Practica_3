@@ -1,0 +1,6 @@
+id;nombre;ciudad
+C001;Ana García;Burgos
+C002;Luis Pérez;Madrid
+C003;María López;Santander
+C004;Pablo Ruiz;Valladolid
+C005;Lucía Martín;Burgos
